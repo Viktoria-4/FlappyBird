@@ -15,6 +15,10 @@ import os
 from generate_assets import generate_all
 import pygame
 
+pygame.mixer.init()
+
+pygame.mixer.music.load("assets/sounds/bg.mp3")
+pygame.mixer.music.play()
 # Перевіряємо наявність assets
 assets_dir = os.path.join(os.path.dirname(__file__), "assets")
 required = ["bird_up.png", "bird_mid.png", "bird_down.png",
